@@ -1,0 +1,19 @@
+{
+  "name": "cli-to-chat-app",
+  "version": "0.1.0",
+  "description": "Bridge between Slack and Claude Code CLI",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@slack/bolt": "^4.1.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  }
+}
